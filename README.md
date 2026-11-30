@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:30-11-2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,105 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Create a New Sketch:
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+   Open autodesk fusion 360 on your computer. From the Design workspace, select the
+Create Sketch option from the toolbar. The sketch environment will open with the available
+construction planes.
+  <img width="370" height="753" alt="image" src="https://github.com/user-attachments/assets/a5288e97-fc09-4ae1-9ce7-736e17fead15" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Select the Sketching Plane:
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+   Select the appropriate plane (XY, XZ, or YZ) according to the given drawing and project
+requirements. The selected plane will become the working surface for creating the sketch.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+3. Create the Basic Geometry:
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+   Use the sketching tools available in Fusion 360 to draw the required geometry. Tools such
+as (Line, Circle, Arc, Rectangle, Polygon, and Point) can be used to construct the given sketch.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+4. Make the fork slot:
+   
+    Select the end face at the 52 mm body end and start a sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+   Draw a centered rectangle for the slot: 16 mm wide × 16 mm high. Center it across the
+  32 mm body width and vertically through the body’s 32 mm thickness.
 
-7.	Use extrude option to convert 3D model from sketch
+   Use Extrude > Cut, through the full 52 mm body length, to split the body into two
+  prongs.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+   This leaves two 16 mm thick prongs around a 16 mm central gap.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+5. Add the prong holes:
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+   On an outer side face of a prong, start a sketch.
+
+   Place a Ø18 mm circle with its center 16 mm from the bottom edge and aligned with
+  the rounded end shown in the drawing.
+
+   Cut through both prongs. If Fusion does not cut both with one feature, use Through All
+  with both prongs selected.
+
+   The drawing indicates the hole center is at the rounded end of the fork. It does not give a
+  separate center-to-end dimension, so align it with the end profile shown rather than assigning
+  an unsupported dimension.
+
+6. Add the stem:
+
+    Select the opposite end face of the body and sketch a Ø18 mm circle centered on the
+ body.
+    Extrude it outward 32 mm. This gives an overall length of 84 mm (52 + 32).
+
+7. Round the fork end:
+
+    The front view shows a rounded outer end around the hole. Add a 16 mm radius rounding to
+the outer end of each prong, centered on the Ø18 hole axis. Use a sketch/profile cut or Fusion’s
+Fillet where the geometry allows it.
+
+8. Check against the drawing
+
+Confirm the main dimensions:
+
+● Body: 52 × 32 × 32 mm
+
+● Fork slot: 16 mm
+
+● Prong holes: Ø18 mm
+
+● Stem: Ø18 mm × 32 mm
+
+● Overall length: 84 mm
+
+● Hole center height: 16 mm from the bottom
+
+The drawing does not fully dimension the slot’s position along the body or the stem’s exact
+position across the width. The steps above assume the fork slot runs through the body length
+and the stem is centered on the far end face.
+  <img width="486" height="652" alt="image" src="https://github.com/user-attachments/assets/8b256a29-5539-4a7d-9594-1693bfa4e3a2" />
+
+9. Finish the Sketch:
+    
+   Check the final drawing for correct geometry, dimensions, view arrangement, and ISO
+standard representation, select Finish Sketch. Make any necessary corrections before finalizing
+the drawing. This exits the sketching environment and saves the completed 2D sketch within the
+Fusion 360 design.
+  <img width="569" height="270" alt="image" src="https://github.com/user-attachments/assets/a560d3ec-c8c3-48ec-b5a4-11e6278d516f" />
+
+10. Save the Final Project:
+ 
+   Check the completed 2D sketch against the given reference drawing. Save the Fusion 360
+design with an appropriate project name. Ensure that the dimensions, symmetrical profile and
+central cutout match the required design . Save the completed Fusion 360 design and drawing
+file with the appropriate project name.
+
+
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+  ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+  <img width="975" height="700" alt="image" src="https://github.com/user-attachments/assets/1e203b9e-7f0a-47ef-b363-37095442d9cd" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
